@@ -1,0 +1,322 @@
+{
+  "reports": [
+    {
+      "discussion_id": 1,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "The UI should be simpler for users.",
+          "keywords": [
+            "simpler"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'simpler' mean? Fewer elements, simpler navigation, or fewer colors?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 2,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Add a modern look to the dashboard.",
+          "keywords": [
+            "modern"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'modern' mean? Minimal, material-based, or high-contrast?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 3,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Improve backend performance before release.",
+          "keywords": [
+            "improve"
+          ],
+          "ambiguity_type": "vague_verb",
+          "clarification_prompt": "What does 'improve' mean? Improve performance, UX, or error handling?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 4,
+      "total_sentences": 3,
+      "ambiguous_sentences": 3,
+      "findings": [
+        {
+          "sentence": "Simplify layout.",
+          "keywords": [
+            "simplify"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'simplify' mean? Fewer elements, simpler navigation, or fewer colors?"
+        },
+        {
+          "sentence": "Make colors more vibrant.",
+          "keywords": [
+            "vibrant"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'vibrant' mean? Brighter colors, higher saturation, or more varied palette?"
+        },
+        {
+          "sentence": "Icons should be more intuitive.",
+          "keywords": [
+            "intuitive"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'intuitive' mean? Better labeling, fewer steps, or clearer icons?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 5,
+      "total_sentences": 2,
+      "ambiguous_sentences": 2,
+      "findings": [
+        {
+          "sentence": "Make the homepage more intuitive.",
+          "keywords": [
+            "intuitive"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'intuitive' mean? Better labeling, fewer steps, or clearer icons?"
+        },
+        {
+          "sentence": "The login process should be faster.",
+          "keywords": [
+            "faster"
+          ],
+          "ambiguity_type": "vague_verb",
+          "clarification_prompt": "What does 'faster' mean? Faster load times, faster transitions, or faster backend processing?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 6,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Reduce clutter in the sidebar.",
+          "keywords": [
+            "reduce"
+          ],
+          "ambiguity_type": "vague_verb",
+          "clarification_prompt": "What does 'reduce' mean? Reduce content, reduce options, or reduce visual noise?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 7,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "The app should look more professional.",
+          "keywords": [
+            "professional"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'professional' mean? More formal, cleaner layout, or stricter color palette?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 8,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Make the onboarding flow smoother.",
+          "keywords": [
+            "smoother"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'smoother' mean? Fewer jarring transitions, faster animations, or fewer steps?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 9,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Add more vibrant colors to the charts.",
+          "keywords": [
+            "vibrant"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'vibrant' mean? Brighter colors, higher saturation, or more varied palette?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 10,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Improve error messages for users.",
+          "keywords": [
+            "improve"
+          ],
+          "ambiguity_type": "vague_verb",
+          "clarification_prompt": "What does 'improve' mean? Improve performance, UX, or error handling?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 11,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "The settings page should be more organized.",
+          "keywords": [
+            "organized"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'organized' mean? Fewer sections, grouped settings, or better labeling?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 12,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Enhance dashboard analytics readability.",
+          "keywords": [
+            "enhance"
+          ],
+          "ambiguity_type": "vague_verb",
+          "clarification_prompt": "What does 'enhance' mean? Enhance readability, performance, or feature set?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 13,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "The navigation menu should be more intuitive.",
+          "keywords": [
+            "intuitive"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'intuitive' mean? Better labeling, fewer steps, or clearer icons?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 14,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Make search results more relevant.",
+          "keywords": [
+            "relevant"
+          ],
+          "ambiguity_type": "vague_verb",
+          "clarification_prompt": "What does 'relevant' mean? Based on recency, user preferences, or behavior?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 15,
+      "total_sentences": 1,
+      "ambiguous_sentences": 0,
+      "findings": []
+    },
+    {
+      "discussion_id": 16,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Improve mobile responsiveness.",
+          "keywords": [
+            "improve"
+          ],
+          "ambiguity_type": "vague_verb",
+          "clarification_prompt": "What does 'improve' mean? Improve performance, UX, or error handling?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 17,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Make charts easier to interpret.",
+          "keywords": [
+            "easier"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'easier' mean? Fewer steps, clearer labeling, or better defaults?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 18,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "The feedback form should be simpler and faster.",
+          "keywords": [
+            "simpler",
+            "faster"
+          ],
+          "ambiguity_type": "subjective_adjective,vague_verb",
+          "clarification_prompt": "What does 'simpler' mean? Fewer elements, simpler navigation, or fewer colors? Also, What does 'faster' mean? Faster load times, faster transitions, or faster backend processing?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 19,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Optimize the loading speed of the dashboard.",
+          "keywords": [
+            "optimize"
+          ],
+          "ambiguity_type": "vague_verb",
+          "clarification_prompt": "What does 'optimize' mean? Optimize for speed, memory, or developer experience?"
+        }
+      ]
+    },
+    {
+      "discussion_id": 20,
+      "total_sentences": 1,
+      "ambiguous_sentences": 1,
+      "findings": [
+        {
+          "sentence": "Icons should be clearer and easier to understand.",
+          "keywords": [
+            "clearer",
+            "easier"
+          ],
+          "ambiguity_type": "subjective_adjective",
+          "clarification_prompt": "What does 'clearer' mean? Clearer labels, clearer icons, or simplified layout? Also, What does 'easier' mean? Fewer steps, clearer labeling, or better defaults?"
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

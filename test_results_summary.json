@@ -1,0 +1,59 @@
+{
+  "main_test": {
+    "metrics": {
+      "tp": 21,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "total_sentences": 23,
+      "predicted": 21,
+      "expected": 21
+    },
+    "warnings": []
+  },
+  "edge_test": {
+    "edge_warnings": [
+      "Skipping non-string content in discussion 100: 42 (int).",
+      "Skipping empty list in discussion 101.",
+      "Skipping null content in discussion 102."
+    ],
+    "edge_reports": [
+      {
+        "discussion_id": 100,
+        "total_sentences": 0,
+        "ambiguous_sentences": 0,
+        "findings": []
+      },
+      {
+        "discussion_id": 101,
+        "total_sentences": 0,
+        "ambiguous_sentences": 0,
+        "findings": []
+      },
+      {
+        "discussion_id": 102,
+        "total_sentences": 0,
+        "ambiguous_sentences": 0,
+        "findings": []
+      },
+      {
+        "discussion_id": 103,
+        "total_sentences": 1,
+        "ambiguous_sentences": 1,
+        "findings": [
+          {
+            "sentence": "Make the UI more modern and simpler.",
+            "ambiguity_type": "subjective_adjective",
+            "clarification_prompt": "What does 'simpler' mean? Fewer elements, simpler navigation, or fewer colors? What does 'modern' mean? A minimalist layout, updated colors, or new typography?"
+          }
+        ]
+      }
+    ],
+    "checks_passed": 4,
+    "checks_total": 4,
+    "edge_case_success_rate": 1.0
+  }
+}

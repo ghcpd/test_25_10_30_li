@@ -1,0 +1,2 @@
+# PowerShell setup script
+python -m venv .venv; .\.venv\Scripts\Activate; python -m pip install --upgrade pip; python -m pip install -r requirements.txt; Write-Host "Setup complete. Use .\\.venv\\Scripts\\Activate to activate the venv"

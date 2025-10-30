@@ -1,0 +1,15 @@
+{
+  "expected": [
+    {"discussion_id": 1, "ambiguous_sentences": 1, "keywords": ["simpler"]},
+    {"discussion_id": 4, "ambiguous_sentences": 3, "keywords": ["simplify", "vibrant", "intuitive"]},
+    {"discussion_id": 18, "ambiguous_sentences": 1, "keywords": ["simpler", "faster"]},
+
+    {"discussion_id": 101, "ambiguous_sentences": 0},
+    {"discussion_id": 102, "ambiguous_sentences": 0},
+    {"discussion_id": 103, "ambiguous_sentences": 0},
+    {"discussion_id": 104, "ambiguous_sentences": 0},
+    {"discussion_id": 105, "ambiguous_sentences": 1, "keywords": ["modern"]},
+    {"discussion_id": 106, "ambiguous_sentences": 1, "keywords": ["optimize"]},
+    {"discussion_id": 107, "ambiguous_sentences": 0}
+  ]
+}

@@ -1,0 +1,8 @@
+# Ambiguity Detection System Requirements
+# Python 3.8 or higher required
+
+# Core dependencies (minimal, only stdlib required)
+# No external packages are strictly required for the core functionality
+
+# Development dependencies
+pytest>=7.0.0  # For running tests with pytest alternative

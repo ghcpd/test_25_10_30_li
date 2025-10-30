@@ -1,0 +1,24 @@
+{
+  "team_discussions": [
+    {"id": 1, "content": "The UI should be simpler for users."},
+    {"id": 2, "content": "Add a modern look to the dashboard."},
+    {"id": 3, "content": "Improve backend performance before release."},
+    {"id": 4, "content": {"page1": ["Simplify layout.", "Make colors more vibrant."], "page2": ["Icons should be more intuitive."]}},
+    {"id": 5, "content": ["Make the homepage more intuitive.", "The login process should be faster."]},
+    {"id": 6, "content": "Reduce clutter in the sidebar."},
+    {"id": 7, "content": "The app should look more professional."},
+    {"id": 8, "content": "Make the onboarding flow smoother."},
+    {"id": 9, "content": "Add more vibrant colors to the charts."},
+    {"id": 10, "content": "Improve error messages for users."},
+    {"id": 11, "content": "The settings page should be more organized."},
+    {"id": 12, "content": "Enhance dashboard analytics readability."},
+    {"id": 13, "content": "The navigation menu should be more intuitive."},
+    {"id": 14, "content": "Make search results more relevant."},
+    {"id": 15, "content": "The notifications should be less intrusive."},
+    {"id": 16, "content": "Improve mobile responsiveness."},
+    {"id": 17, "content": "Make charts easier to interpret."},
+    {"id": 18, "content": "The feedback form should be simpler and faster."},
+    {"id": 19, "content": "Optimize the loading speed of the dashboard."},
+    {"id": 20, "content": "Icons should be clearer and easier to understand."}
+  ]
+}
